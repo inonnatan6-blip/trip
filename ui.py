@@ -8,6 +8,8 @@ def print_menu()-> None:
     print("0. Exit")
 def read_name()->str:
     name =input("Name:").strip().lower()
+    while not name.replace(" ", "").isalpha():
+                print("name is invalid")
     return name 
 
 def available_name():
@@ -27,3 +29,4 @@ def read_amount():
             continue
         return reason_of_paying, Amount   
                   
+

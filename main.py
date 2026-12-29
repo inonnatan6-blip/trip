@@ -1,5 +1,6 @@
 import trip
 import ui
+<<<<<<< HEAD
 
 def main():
 
@@ -15,6 +16,7 @@ def main():
                
         if choice == "0":
             break    
+
 
 
 main()
