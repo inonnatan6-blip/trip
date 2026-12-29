@@ -1,6 +1,5 @@
 import trip
 import ui
-<<<<<<< HEAD
 
 def main():
 
@@ -10,15 +9,15 @@ def main():
         ui.print_menu()
         choice = input("choose: ")
         if choice == "1":
-            trip.handle_add_friend()
+            trip.handle_add_friend(friends)
         elif choice == "2":
-            trip.handle_add_details_about_the_expenses()
+            trip.handle_add_details_about_the_expenses(friends)
                
         if choice == "0":
             break    
 
 
-
+        print(friends)
 main()
 
 

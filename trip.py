@@ -1,9 +1,8 @@
 import  ui
 
 def handle_add_friend(friends:list):
-    friend={}
-    name = ui.read_name()
-    friend["name"]=name 
+    friend={"name":ui.read_name(), "expenses":{}}
+    
     friends.append(friend)
 
 def handle_add_details_about_the_expenses(friends:list):
