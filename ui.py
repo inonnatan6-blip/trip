@@ -12,8 +12,6 @@ def read_name()->str:
                 print("name is invalid")            
     return name 
 
-
-
 def read_amount():
     while True:
         reason_of_paying = input("for what? ").strip().lower()
@@ -30,7 +28,10 @@ def read_amount():
             print("amount must be positive")
             continue
         return reason_of_paying, Amount   
-                  
+def print_expences(what:dict,sum:int):
+    for key in what:
+          print(f'{key}: {what[key]["sum"]} ({", ".join(what[key]["names"])})') 
+    print(f'Total: {sum}')              
 
 def print_conclution(exspenses:list):
      for name, amount, status in exspenses:

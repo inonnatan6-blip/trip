@@ -12,8 +12,10 @@ def main():
             trip.handle_add_friend(friends)
         elif choice == "2":    
             trip.handle_add_details_about_the_expenses(friends)
+        elif choice == "3":
+            trip.handle_Show_expenses(friends)
         elif choice == "4":
-            trip.conclution_balance(friends)       
+            trip.conclution_balance(friends)      
         if choice == "0":
             break    
 
