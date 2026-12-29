@@ -33,6 +33,13 @@ def print_expences(what:dict,sum:int):
           print(f'{key}: {what[key]["sum"]} ({", ".join(what[key]["names"])})') 
     print(f'Total: {sum}')              
 
-def print_conclution(exspenses:list):
-     for name, amount, status in exspenses:
-            print(f"{name} {status} {amount}")
+def read_num(expens:list):
+     while True:
+        num = int(input("Expense number: "))
+        if num <= 0:
+            print("invalid number")
+        elif num > len(expens):
+            print("invalid number")
+        else:
+            break
+     return num
