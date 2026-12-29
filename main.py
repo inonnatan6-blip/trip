@@ -4,6 +4,7 @@ import ui
 def main():
 
     friends = []
+    expans = []
     while True:
 
         ui.print_menu()
@@ -11,9 +12,11 @@ def main():
         if choice == "1":
             trip.handle_add_friend(friends)
         elif choice == "2":
-            trip.handle_add_details_about_the_expenses(friends)
+            trip.handle_add_details_about_the_expenses(friends,expans)
         elif choice == "3":
             trip.handle_Show_expenses(friends)
+        elif choice == "5":
+                    pass
         if choice == "0":
             break    
 
