@@ -9,17 +9,19 @@ def print_menu()-> None:
 def read_name()->str:
     name =input("Name:").strip().lower()
     while not name.replace(" ", "").isalpha():
-                print("name is invalid")
+                print("name is invalid")            
     return name 
 
-def available_name():
-    pass 
+
 
 def read_amount():
     while True:
         reason_of_paying = input("for what? ").strip().lower()
         try:
             Amount = float(input("amount: "))
+            if not Amount:
+                 print("type amount")
+                 continue
         except ValueError:
             print("value error")
             continue
@@ -30,3 +32,6 @@ def read_amount():
         return reason_of_paying, Amount   
                   
 
+def print_conclution(exspenses:list):
+     for name, amount, status in exspenses:
+            print(f"{name} {status} {amount}")
