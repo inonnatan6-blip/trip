@@ -12,5 +12,4 @@ def read_name()->str:
                 print("name is invalid")
                 read_name()
     return name 
-def read_choice():
-    choice =input("C").strip().lower() 
+ 
