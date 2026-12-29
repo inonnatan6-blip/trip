@@ -1,9 +1,8 @@
 import trip
-import display
-
+import ui
 def main():
     friends =[]
-    display.print_menu()
+    ui.print_menu()
 
 
 main()

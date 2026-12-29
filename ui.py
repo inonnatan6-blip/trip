@@ -8,6 +8,9 @@ def print_menu()-> None:
     print("0. Exit")
 def read_name()->str:
     name =input("Name:").strip().lower()
+    while not name.replace(" ", "").isalpha():
+                print("name is invalid")
+                read_name()
     return name 
 def read_choice():
     choice =input("C").strip().lower() 
