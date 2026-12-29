@@ -11,7 +11,8 @@ def main():
         if choice == "1":
             trip.handle_add_friend()
         elif choice == "2":
-            pass    
+            trip.handle_add_details_about_the_expenses()
+               
         if choice == "0":
             break    
 

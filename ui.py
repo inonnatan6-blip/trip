@@ -9,5 +9,21 @@ def print_menu()-> None:
 def read_name()->str:
     name =input("Name:").strip().lower()
     return name 
+
 def available_name():
-    if  
+    pass 
+
+def read_amount():
+    while True:
+        reason_of_paying = input("for what? ").strip().lower()
+        try:
+            Amount = float(input("amount: "))
+        except ValueError:
+            print("value error")
+            continue
+
+        if Amount <= 0:
+            print("amount must be positive")
+            continue
+        return reason_of_paying, Amount   
+                  

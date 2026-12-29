@@ -1,4 +1,5 @@
 import  ui
+
 def handle_add_friend(friends:list,name:str):
     friend={}
     while not name.replace(" ", "").isalpha():
@@ -8,20 +9,15 @@ def handle_add_friend(friends:list,name:str):
     friends.append(friend)
 
 def handle_add_details_about_the_expenses(friends:list):
-      name = input("who paid? ").strip().lower()
+      name = ui.read_name()
       for friend in friends: 
         if friend["name"] == name:
-            reason_of_paying = input("for what? ").strip().lower()
-            try:
-                Amount = float(input("amount: "))
-            except ValueError:
-                print("value error")
-            if Amount <= 0:
-                print("amount must be positive")
-                return    
-                
+            reason , amount = ui.read_amount()  
             expenses = friend["expenses"]
-            expenses[reason_of_paying] = expenses.get(reason_of_paying, 0) + Amount
+            if reason in expenses:
+                 expenses[reason] += amount
+            else:
+                 expenses[reason] = amount
             return
-                   
-        print("invalid name")
+                       
+      print("invalid name")
