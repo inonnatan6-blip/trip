@@ -10,6 +10,11 @@ def read_name()->str:
     name =input("Name:").strip().lower()
     while not name.replace(" ", "").isalpha():
                 print("name is invalid")
-                read_name()
     return name 
- 
+def all_expenses(friends:list[dict]):
+       
+       for friend in friends:
+
+        
+       
+              

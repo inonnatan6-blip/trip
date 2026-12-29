@@ -1,14 +1,15 @@
 import trip
 import ui
 def main():
-    debts =[]
-    expenses =[]
+    friends =[]
     while True:
         ui.print_menu()
         choice = input("Choose:")
         if choice == "1":
             trip.handle_add_friend()
-        if choice == "0":
+        elif choice == "3":
+            pass
+        elif choice == "0":
             break
 
 
