@@ -9,7 +9,7 @@ def print_menu()-> None:
 def read_name()->str:
     name =input("Name:").strip().lower()
     while not name.replace(" ", "").isalpha():
-                print("name is invalid")
+                print("name is invalid")            
     return name 
 
 def read_amount():
@@ -17,6 +17,9 @@ def read_amount():
         reason_of_paying = input("for what? ").strip().lower()
         try:
             Amount = float(input("amount: "))
+            if not Amount:
+                 print("type amount")
+                 continue
         except ValueError:
             print("value error")
             continue
@@ -30,3 +33,6 @@ def print_expences(what:dict,sum:int):
           print(f'{key}: {what[key]["sum"]} ({", ".join(what[key]["names"])})') 
     print(f'Total: {sum}')              
 
+def print_conclution(exspenses:list):
+     for name, amount, status in exspenses:
+            print(f"{name} {status} {amount}")
