@@ -1,19 +1,23 @@
 import trip
 import ui
+
 def main():
-    friends =[]
+
+    friends = []
     while True:
+
         ui.print_menu()
-        choice = input("Choose:")
+        choice = input("choose: ")
         if choice == "1":
-            trip.handle_add_friend()
-        elif choice == "3":
-            pass
-        elif choice == "0":
-            break
+            trip.handle_add_friend(friends)
+        elif choice == "2":
+            trip.handle_add_details_about_the_expenses(friends)
+               
+        if choice == "0":
+            break    
 
 
-
+        print(friends)
 main()
 
 
